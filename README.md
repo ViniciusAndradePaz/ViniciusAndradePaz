@@ -7,7 +7,7 @@
 ---
 
 <div align="center">
-  <img height="160em" src="https://streak-stats.demolab.com?user=NoKKziN&theme=tokyonight"/>
+  <!-- <img height="160em" src="https://streak-stats.demolab.com?user=NoKKziN&theme=tokyonight"/> -->
   
   ![Estatísticas](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=NoKKziN&theme=tokyonight)
 </div>
