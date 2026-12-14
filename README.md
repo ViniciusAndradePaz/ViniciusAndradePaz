@@ -9,7 +9,7 @@
 <div align="center">
   <!-- <img height="160em" src="https://streak-stats.demolab.com?user=NoKKziN&theme=tokyonight"/> -->
   
-  ![Estatísticas](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=NoKKziN&theme=tokyonight)
+  ![Estatísticas](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ViniciusAndradePaz&theme=tokyonight)
 </div>
 
 ## 🧠 About Me
